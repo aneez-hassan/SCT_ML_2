@@ -8,6 +8,6 @@ This project applies the K-Means clustering algorithm to segment customers based
 - Visualizing the customer segments
 - Evaluating cluster quality with silhouette score
 
-Author: Your Name  
+Author: Aneez Hassan  
 Internship: SkillCraft Technology - Machine Learning Track
 
